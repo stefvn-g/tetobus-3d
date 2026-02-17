@@ -1,0 +1,7723 @@
+{
+  "metadata": {
+    "generated": "2025-11-29T19:01:23.787Z",
+    "count": 406,
+    "templateCount": 20
+  },
+  "buildings": [
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1681.83,
+        7,
+        937.56
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1756.07,
+        10,
+        998.17
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1735.81,
+        11.5,
+        1059.68
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1829.32,
+        10,
+        1057.6
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1779.45,
+        11.5,
+        1088.76
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1831.34,
+        11.5,
+        1124.55
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1879.8,
+        12,
+        1126.41
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1950.02,
+        10,
+        1122.96
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1925.26,
+        3,
+        1172.99
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2008.09,
+        11.5,
+        1158.87
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2020.19,
+        11,
+        1229.36
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2088.97,
+        11.5,
+        1185.04
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2122.24,
+        5.5,
+        1224.43
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2071.03,
+        11.5,
+        1260.16
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2173.79,
+        11.5,
+        1202.99
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2142.62,
+        3,
+        1280.97
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2216,
+        6.5,
+        1245.14
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2204.8,
+        12,
+        1305.22
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2254.25,
+        2,
+        1321.72
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2284.38,
+        2,
+        1250.95
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2315.25,
+        8.5,
+        1299.23
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2292.98,
+        12,
+        1353.33
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2368.27,
+        9.5,
+        1272.8
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2356.87,
+        6.5,
+        1325.92
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2336.56,
+        3,
+        1369.99
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2398.9,
+        8.5,
+        1342.65
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2469.01,
+        11.5,
+        1320.66
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2442.84,
+        6.5,
+        1374.19
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2383.79,
+        10,
+        1402.3
+      ],
+      "rot": [
+        0,
+        -0.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2418.55,
+        8.5,
+        1423.38
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2536.25,
+        5.5,
+        1360
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2492.17,
+        8.5,
+        1392.69
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2465.6,
+        3,
+        1431.76
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2542.8,
+        6.5,
+        1418.74
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2506.34,
+        8.5,
+        1461.23
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2601.2,
+        5.5,
+        1417.9
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2563.52,
+        11.5,
+        1476.91
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2649.07,
+        11.5,
+        1445.27
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2602.03,
+        5.5,
+        1501.22
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2692.5,
+        5.5,
+        1469.42
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2664.12,
+        3,
+        1517.65
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2748.04,
+        13.5,
+        1474.86
+      ],
+      "rot": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2723.59,
+        5.5,
+        1522.99
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2787.5,
+        11.5,
+        1523.16
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2755.91,
+        11.5,
+        1576.97
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2852.13,
+        13.5,
+        1535.84
+      ],
+      "rot": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2806.85,
+        11.5,
+        1600.35
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2886.75,
+        7,
+        1583.23
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2934.67,
+        6.5,
+        1519.56
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2900.09,
+        11.5,
+        1634.89
+      ],
+      "rot": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2958.27,
+        13.5,
+        1582.08
+      ],
+      "rot": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3042.86,
+        7.5,
+        1565.53
+      ],
+      "rot": [
+        0,
+        -0.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3023.19,
+        7.5,
+        1617.62
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2969.55,
+        13.5,
+        1661.7
+      ],
+      "rot": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3041.19,
+        11.5,
+        1691.24
+      ],
+      "rot": [
+        0,
+        -0.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3102.54,
+        7.5,
+        1657.84
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3097.45,
+        6.5,
+        1616.83
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3174.36,
+        7.5,
+        1628.88
+      ],
+      "rot": [
+        0,
+        -0.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3199.98,
+        7.5,
+        1676.06
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 3
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3156.6,
+        11.5,
+        1729.93
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3209.06,
+        7.5,
+        1729
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3262.47,
+        13.5,
+        1733.69
+      ],
+      "rot": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3282.23,
+        6.5,
+        1676.71
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3317.05,
+        8,
+        1749.8
+      ],
+      "rot": [
+        0,
+        -0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3362.7,
+        3,
+        1701.21
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3360,
+        12,
+        1774.21
+      ],
+      "rot": [
+        0,
+        -0.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3436.19,
+        11.5,
+        1793.5
+      ],
+      "rot": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3458.88,
+        3,
+        1733.51
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1628.64,
+        11.5,
+        979.88
+      ],
+      "rot": [
+        0,
+        0.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1579.53,
+        12,
+        983.34
+      ],
+      "rot": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1592.88,
+        11.5,
+        1055.57
+      ],
+      "rot": [
+        0,
+        0.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1540.7,
+        12,
+        1042.67
+      ],
+      "rot": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1556.13,
+        11.5,
+        1103.3
+      ],
+      "rot": [
+        0,
+        0.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1482.96,
+        5.5,
+        1046.67
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1509.18,
+        3,
+        1143.19
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1455.54,
+        5.5,
+        1109.46
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1444.13,
+        7,
+        1176.28
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1393.48,
+        10,
+        1152.45
+      ],
+      "rot": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1432.13,
+        10,
+        1242.92
+      ],
+      "rot": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1380.56,
+        8.5,
+        1220.7
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1332.67,
+        12,
+        1260.5
+      ],
+      "rot": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1384.68,
+        6.5,
+        1285.8
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1337.3,
+        3,
+        1355.46
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1293.5,
+        8.5,
+        1310.34
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1230.51,
+        5.5,
+        1352.08
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1261.17,
+        6.5,
+        1393.89
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1293.47,
+        11.5,
+        1435.35
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1236.53,
+        7,
+        1475.52
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1185.28,
+        11.5,
+        1454.39
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1222.95,
+        3,
+        1536.47
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1176.4,
+        5.5,
+        1598.25
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1144.05,
+        2,
+        1544.49
+      ],
+      "rot": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1089.24,
+        11.5,
+        1605.03
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1134.13,
+        11.5,
+        1657.92
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1088.03,
+        3,
+        1720.43
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1037.07,
+        6.5,
+        1686.44
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        994.77,
+        5.5,
+        1663.22
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1025.83,
+        7,
+        1755.4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1010.22,
+        6.5,
+        1811.28
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        971.23,
+        11.5,
+        1753.4
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        950.47,
+        7,
+        1818.58
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        944.39,
+        11.5,
+        1872.16
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        896.62,
+        2,
+        1826.79
+      ],
+      "rot": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        841.72,
+        5.5,
+        1812.77
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        882.44,
+        3,
+        1921.51
+      ],
+      "rot": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        835.61,
+        2,
+        1879.26
+      ],
+      "rot": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        813.79,
+        7,
+        1935.89
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        788.53,
+        2,
+        1971.03
+      ],
+      "rot": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        737.48,
+        11.5,
+        1964.27
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        771.51,
+        11.5,
+        2032.79
+      ],
+      "rot": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        704.93,
+        7,
+        2035.65
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        721.46,
+        11.5,
+        2088.85
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        670.15,
+        7,
+        2102.57
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        662.02,
+        11.5,
+        2162.63
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        613.74,
+        7,
+        2157.32
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        616.22,
+        3,
+        2235.84
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        549.46,
+        7,
+        2244.56
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        579.01,
+        6.5,
+        2316.09
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        500.88,
+        3,
+        2336.42
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        559,
+        6.5,
+        2426.15
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        508.98,
+        7,
+        2413.87
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        469.36,
+        6.5,
+        2483.33
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        536.56,
+        3,
+        2528.89
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        487.13,
+        2,
+        2558.8
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        452.37,
+        7,
+        2570.53
+      ],
+      "rot": [
+        0,
+        -1.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        495.27,
+        7,
+        2609.8
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        532.96,
+        11.5,
+        2645.59
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        424.34,
+        3,
+        2673.8
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        531.22,
+        11.5,
+        2703.96
+      ],
+      "rot": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        481.22,
+        11.5,
+        2703.96
+      ],
+      "rot": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        487.66,
+        2,
+        2761.42
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        450.68,
+        7,
+        2767.15
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        496.98,
+        3,
+        2832.75
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        412.01,
+        6.5,
+        2753.96
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        411.16,
+        6.5,
+        2834.21
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        449.57,
+        11.5,
+        2864.49
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        494.85,
+        2,
+        2896.25
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        458,
+        7,
+        2921
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        383.16,
+        5.5,
+        2894.72
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        399.52,
+        7,
+        2965.04
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        460.22,
+        6.5,
+        2976.85
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        479.2,
+        2,
+        3026.21
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        410.94,
+        11.5,
+        3036.76
+      ],
+      "rot": [
+        0,
+        1.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        362.9,
+        3,
+        3077.22
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        459.5,
+        3,
+        3091.74
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        351.69,
+        5.5,
+        3140.69
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        403.38,
+        11.5,
+        3173.66
+      ],
+      "rot": [
+        0,
+        1.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        437.3,
+        7,
+        3159.42
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        435.76,
+        3,
+        3257.34
+      ],
+      "rot": [
+        0,
+        1.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        355.37,
+        6.5,
+        3213.95
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        302.55,
+        5.5,
+        3239.15
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        377.7,
+        7,
+        3305.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        431.14,
+        2,
+        3335.32
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        400.33,
+        6.5,
+        3387.28
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        345.36,
+        11.5,
+        3420.09
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        290.93,
+        11.5,
+        3435.06
+      ],
+      "rot": [
+        0,
+        1.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        326.67,
+        2,
+        3491.82
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        397.5,
+        3,
+        3503.64
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        345.13,
+        11.5,
+        3563.37
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        392.3,
+        2,
+        3577.05
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        271.27,
+        3,
+        3598.48
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        373.26,
+        6.5,
+        3644.01
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        319.84,
+        2,
+        3652.86
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        312.18,
+        2,
+        3695.88
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        254.8,
+        11.5,
+        3689.88
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        351.25,
+        3,
+        3774.7
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        275.44,
+        6.5,
+        3779.78
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        252.2,
+        11.5,
+        3840.18
+      ],
+      "rot": [
+        0,
+        1.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        310.87,
+        2,
+        3843.38
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        352.81,
+        2,
+        3857.06
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        318.42,
+        6.5,
+        3917.37
+      ],
+      "rot": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        233.72,
+        3,
+        3909.89
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        327.94,
+        2,
+        3981.53
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        272.23,
+        2,
+        3976.53
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        220.64,
+        2,
+        4035.6
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        307.67,
+        3,
+        4048.06
+      ],
+      "rot": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1638.34,
+        5.5,
+        1105.17
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1685.24,
+        9.5,
+        1132.05
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1618.72,
+        9,
+        1140.74
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1626.84,
+        5.5,
+        1171.42
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1676.26,
+        0,
+        1183.02
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1588.79,
+        9.5,
+        1185.4
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1630.01,
+        9,
+        1214.51
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1665.95,
+        7,
+        1250.35
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1562.15,
+        0,
+        1217.55
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1586.82,
+        0,
+        1253.21
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1620.39,
+        5.5,
+        1247.31
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1531.61,
+        5.5,
+        1253.75
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1553.41,
+        9.5,
+        1298.24
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1607.6,
+        9,
+        1304.13
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1493.91,
+        5.5,
+        1298.4
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1563.12,
+        0,
+        1347.25
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1471.22,
+        0,
+        1338.9
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1515.03,
+        0,
+        1352.74
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1530,
+        9.5,
+        1392.22
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1483.13,
+        9,
+        1396.65
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1436.68,
+        9.5,
+        1381.77
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1476.99,
+        5.5,
+        1435.95
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1515.25,
+        7,
+        1440.53
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1418.81,
+        0,
+        1423.13
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1439.85,
+        9,
+        1464.32
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1485.27,
+        6.5,
+        1475.93
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1394.64,
+        5.5,
+        1467.21
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1445.11,
+        9.5,
+        1514.7
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1391.67,
+        0,
+        1524.58
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1419.12,
+        6.5,
+        1568.07
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1340.61,
+        9.5,
+        1515.82
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1309.12,
+        0,
+        1572.42
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1319.79,
+        2,
+        1628.13
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1349.08,
+        6.5,
+        1643.48
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1372.43,
+        0,
+        1585.91
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1254.1,
+        9.5,
+        1617.77
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 3
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1291,
+        0,
+        1674.31
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1225.74,
+        5.5,
+        1662.68
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1234.22,
+        8,
+        1712.39
+      ],
+      "rot": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1265.56,
+        6.5,
+        1739.87
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1185.13,
+        9.5,
+        1720.2
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 3
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1218.51,
+        2,
+        1777.53
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1164.58,
+        10,
+        1757
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1141.24,
+        2,
+        1787.09
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1162.11,
+        6.5,
+        1813.29
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1170.61,
+        2,
+        1838.59
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1206.71,
+        6.5,
+        1833.96
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1112.39,
+        6.5,
+        1812.93
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1078.54,
+        9,
+        1847.9
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1124.8,
+        0,
+        1868.4
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1134.26,
+        7,
+        1920.67
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1039.76,
+        9,
+        1886.53
+      ],
+      "rot": [
+        0,
+        3.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 3
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1075.29,
+        7,
+        1923.19
+      ],
+      "rot": [
+        0,
+        -1.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 1
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1010.36,
+        8,
+        1905.92
+      ],
+      "rot": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1026.24,
+        6,
+        1934.04
+      ],
+      "rot": [
+        0,
+        -1.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1057.09,
+        6.5,
+        1980.04
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        973.31,
+        0,
+        1954.95
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1021.47,
+        9,
+        1980.27
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        974.98,
+        7,
+        2006.75
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1013.66,
+        2,
+        2030.87
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        916.35,
+        11.5,
+        1986.62
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        935.03,
+        7.5,
+        2018.88
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        961.86,
+        9.5,
+        2073.22
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        861.75,
+        13,
+        2045.02
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        906.91,
+        2,
+        2060.19
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        953.28,
+        10,
+        2133.87
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        888.79,
+        9.5,
+        2120.19
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        821.96,
+        9.5,
+        2101.61
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        877.12,
+        10,
+        2165.8
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        787.03,
+        10,
+        2138.23
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        820.73,
+        9.5,
+        2183.28
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        884.53,
+        2,
+        2205.34
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        758.97,
+        9.5,
+        2173.88
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        794.25,
+        2,
+        2216.94
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        831.71,
+        2,
+        2247.52
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        733.03,
+        10,
+        2226.29
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        793.82,
+        9,
+        2269.15
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        846.75,
+        7,
+        2313.8
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        693.84,
+        9.5,
+        2268.44
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 3
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        760.35,
+        9.5,
+        2314.94
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        814.57,
+        2,
+        2368.58
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        653.81,
+        2,
+        2335.61
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        700.41,
+        11.5,
+        2350.51
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        765.79,
+        9.5,
+        2407.82
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        650.17,
+        9.5,
+        2403.49
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        719.52,
+        9,
+        2438.67
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        795.26,
+        0,
+        2475.46
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        733.27,
+        2,
+        2496.48
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        651.65,
+        13,
+        2484.06
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        635.17,
+        2,
+        2448.43
+      ],
+      "rot": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        641.38,
+        10,
+        2554.3
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        719.86,
+        9.5,
+        2554.49
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 3
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        787.41,
+        7,
+        2560.37
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        646.37,
+        13,
+        2610.91
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        744.96,
+        0,
+        2613.99
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        715.95,
+        9.5,
+        2670.88
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        662.91,
+        9,
+        2696.31
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        615.31,
+        9.5,
+        2727.22
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        742.84,
+        0,
+        2735.63
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        698.22,
+        9.5,
+        2775.96
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        705.03,
+        9.5,
+        2846
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        647.86,
+        9,
+        2807.69
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        586.23,
+        9.5,
+        2794.03
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        609.28,
+        13,
+        2867.39
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        692.16,
+        9.5,
+        2914.88
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        578.03,
+        10,
+        2917.16
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        641.29,
+        9,
+        2967.24
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        587.78,
+        9.5,
+        2985.69
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        701.07,
+        0,
+        3008.21
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        558.03,
+        10,
+        3055.25
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        644.18,
+        13,
+        3076.34
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        559.08,
+        13,
+        3121.14
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        642.16,
+        0,
+        3149.75
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        633.64,
+        9,
+        3207.08
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        576.32,
+        7,
+        3200.5
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        535.83,
+        9.5,
+        3228.21
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        606.11,
+        9.5,
+        3291.22
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        513.39,
+        13,
+        3324.26
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        592.62,
+        9,
+        3353.56
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        501.04,
+        9.5,
+        3447.64
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        538.39,
+        7,
+        3411.63
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        604.06,
+        13,
+        3441.73
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        562.54,
+        10,
+        3495.95
+      ],
+      "rot": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        623.58,
+        0,
+        3551.88
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        564.35,
+        9,
+        3578.92
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        485.07,
+        13,
+        3556.36
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        467.82,
+        9.5,
+        3656.52
+      ],
+      "rot": [
+        0,
+        -2.2,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        500.52,
+        2,
+        3620.29
+      ],
+      "rot": [
+        0,
+        -1.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        513.85,
+        7,
+        3689.78
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        556.13,
+        9.5,
+        3659.51
+      ],
+      "rot": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        633.19,
+        0,
+        3662.17
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        574.35,
+        13,
+        3750.09
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        536.03,
+        0,
+        3791.46
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        452.13,
+        13,
+        3751.61
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 9
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        460.62,
+        2,
+        3819.14
+      ],
+      "rot": [
+        0,
+        -1.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        536.77,
+        9,
+        3864.82
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        446.07,
+        13,
+        3876.3
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        530.75,
+        0,
+        3929.46
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        433.77,
+        2,
+        3946.08
+      ],
+      "rot": [
+        0,
+        -1.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        493.03,
+        9,
+        3977.21
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        426.39,
+        13,
+        4005.62
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        491.79,
+        2,
+        4060.9
+      ],
+      "rot": [
+        0,
+        -1.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        429.14,
+        0,
+        4099.47
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        461.9,
+        2,
+        4165.59
+      ],
+      "rot": [
+        0,
+        -1.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        376.64,
+        13,
+        4145.52
+      ],
+      "rot": [
+        0,
+        -2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        314.42,
+        2,
+        4117.23
+      ],
+      "rot": [
+        0,
+        -1.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        266.32,
+        2,
+        4093.29
+      ],
+      "rot": [
+        0,
+        1.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1721.2,
+        7,
+        1200.25
+      ],
+      "rot": [
+        0,
+        -2.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1736.63,
+        2,
+        1153.59
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1777.88,
+        11.5,
+        1181.31
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1812.98,
+        2,
+        1204.57
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1759.95,
+        3,
+        1237.71
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1851.85,
+        11.5,
+        1229.41
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1822.34,
+        6.5,
+        1288.4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1877.93,
+        5.5,
+        1264.91
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1861.4,
+        7,
+        1325.47
+      ],
+      "rot": [
+        0,
+        -1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1898.56,
+        2,
+        1361.88
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1917.91,
+        3,
+        1327.7
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        1954.4,
+        11.5,
+        1283.24
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1993.12,
+        2,
+        1328.41
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        1957.41,
+        6.5,
+        1373.85
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2031.29,
+        11.5,
+        1316.01
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2024.72,
+        6.5,
+        1374.92
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2025.97,
+        3,
+        1436.13
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2105.04,
+        11.5,
+        1360.59
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 8
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2105.3,
+        6.5,
+        1413.17
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2161.85,
+        5.5,
+        1397.81
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2139.27,
+        6.5,
+        1446.86
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2218.37,
+        11.5,
+        1422.07
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2203.28,
+        3,
+        1474.25
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2296.49,
+        5.5,
+        1451.42
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2260.53,
+        6.5,
+        1499.74
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2365.77,
+        7,
+        1483.97
+      ],
+      "rot": [
+        0,
+        -1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2321.03,
+        11.5,
+        1498.94
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2361.55,
+        3,
+        1546.6
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2427.05,
+        11.5,
+        1513.09
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2417.89,
+        6.5,
+        1568.64
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2461.94,
+        5.5,
+        1572.23
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 0
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2486.56,
+        7,
+        1528.66
+      ],
+      "rot": [
+        0,
+        -1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2534.03,
+        11.5,
+        1550.95
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2508.43,
+        2,
+        1576.47
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2491.64,
+        6.5,
+        1611.91
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2574.47,
+        2,
+        1578.99
+      ],
+      "rot": [
+        0,
+        -0.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2558.18,
+        2,
+        1615.24
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2537.61,
+        6.5,
+        1650.97
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2617.52,
+        6.5,
+        1619.55
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2593.12,
+        3,
+        1673.79
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2667.18,
+        11.5,
+        1631.8
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2666.89,
+        6.5,
+        1659.87
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2745.58,
+        8.5,
+        1666.02
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2713.39,
+        7,
+        1678.85
+      ],
+      "rot": [
+        0,
+        -1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2683.67,
+        6.5,
+        1706.86
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2801.92,
+        6.5,
+        1683.96
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2752.8,
+        5.5,
+        1714.65
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 7
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2851.73,
+        8.5,
+        1708.65
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2793.19,
+        6.5,
+        1736.83
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2821.95,
+        8.5,
+        1770.41
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2866.97,
+        7,
+        1752.08
+      ],
+      "rot": [
+        0,
+        -1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2915.78,
+        11.5,
+        1733.26
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2892.45,
+        7,
+        1794.56
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2976.17,
+        7,
+        1754.21
+      ],
+      "rot": [
+        0,
+        -1.1,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2949,
+        8.5,
+        1787.92
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        2950.34,
+        3,
+        1845.85
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        2990.25,
+        11.5,
+        1788.71
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3019.32,
+        8.5,
+        1759.76
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3028.23,
+        8.5,
+        1816
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3024.15,
+        7,
+        1849.48
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3056.72,
+        6.5,
+        1877.31
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3088.72,
+        6.5,
+        1833.58
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 14
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3087.32,
+        11.5,
+        1792.2
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3110.22,
+        6.5,
+        1896.4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3143.35,
+        7,
+        1920.68
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3166.54,
+        6.5,
+        1944.81
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3215.54,
+        11.5,
+        1972.23
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 2
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3274.26,
+        6.5,
+        1959.56
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 10
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3302.07,
+        6.5,
+        1841.27
+      ],
+      "rot": [
+        0,
+        -2.6,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 13
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3331.89,
+        3,
+        1873.04
+      ],
+      "rot": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3386.72,
+        7,
+        1889.38
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3314.96,
+        6.5,
+        1918.97
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3305.82,
+        11.5,
+        1997.15
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 5
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3374.53,
+        11.5,
+        1955.11
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 4
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3391.69,
+        6.5,
+        1917.89
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3430.61,
+        7,
+        1980.87
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3458.34,
+        7,
+        1939.16
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_1.glb",
+      "pos": [
+        3452.19,
+        11.5,
+        1888.51
+      ],
+      "rot": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 6
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3518.44,
+        3,
+        1906.82
+      ],
+      "rot": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3574.81,
+        7,
+        1876.21
+      ],
+      "rot": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 16
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3541.89,
+        6.5,
+        1834.16
+      ],
+      "rot": [
+        0,
+        -4.4,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 11
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3498.17,
+        6.5,
+        1798.83
+      ],
+      "rot": [
+        0,
+        -3.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 15
+    },
+    {
+      "model": "models/buildings_2.glb",
+      "pos": [
+        3398.86,
+        7,
+        1744.27
+      ],
+      "rot": [
+        0,
+        2.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "buildingIndex": 12
+    }
+  ]
+}
